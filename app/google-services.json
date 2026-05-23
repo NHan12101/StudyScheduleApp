@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "934543677920",
+    "project_id": "studyschedule-d8f74",
+    "storage_bucket": "studyschedule-d8f74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934543677920:android:1e8bc5aec462a42f277385",
+        "android_client_info": {
+          "package_name": "com.example.studyschedule"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934543677920-nmfjjsr3k3a8q3llrt5nttrlfq22ipe9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.studyschedule",
+            "certificate_hash": "c2256c90002d93f99f05bcfb2fb020eb9a8a40b4"
+          }
+        },
+        {
+          "client_id": "934543677920-0giitqqtl4rcra3f0n68mo752al14h3f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCGEw8vRvQjECca9shSodWy7BbOftyYxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934543677920-0giitqqtl4rcra3f0n68mo752al14h3f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
